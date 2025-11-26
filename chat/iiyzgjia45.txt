@@ -1,0 +1,7 @@
+--- NEW SESSION STARTED ---
+[2025-11-23T15:37:08.837Z] [SYSTEM] App Started. GPU Acceleration: Disabled
+[2025-11-23T15:37:08.841Z] [SYSTEM] CPU Architecture: x64
+[2025-11-23T15:37:13.405Z] [UI] [Start] 开始分析文件: IkeWilliam - 若把你..(Radio Edit).mp3, 大小: 8.99 MB
+[2025-11-23T15:37:13.423Z] [UI] [Step 1] ArrayBuffer 读取完成. 长度: 9428786
+[2025-11-23T15:37:13.425Z] [UI] [Step 2] 开始 decodeAudioData (Offline Mode)...
+[2025-11-23T15:37:13.746Z] [CRITICAL] Render Process Gone! Reason: crashed, Exit Code: -1073741819

@@ -1,0 +1,7 @@
+--- NEW SESSION STARTED ---
+[2025-11-24T07:05:17.325Z] [SYSTEM] GPU Config FORCED RESET to DISABLED for stability.
+[2025-11-24T07:05:17.327Z] [SYSTEM] GPU Config Loaded: {"enabled":false}
+[2025-11-24T07:05:17.328Z] [SYSTEM] GPU Acceleration: DISABLED (via config)
+[2025-11-24T07:05:17.380Z] [SYSTEM] App Started.
+[2025-11-24T07:05:17.381Z] [SYSTEM] CPU Architecture: x64
+[2025-11-24T07:05:19.460Z] [CONFIG] GPU Config Updated: {"enabled":true}

@@ -1,0 +1,7 @@
+--- NEW SESSION STARTED ---
+[2025-11-23T14:57:51.241Z] [SYSTEM] App Started. GPU Acceleration: Disabled
+[2025-11-23T14:57:51.243Z] [SYSTEM] CPU Architecture: x64
+[2025-11-23T14:57:55.243Z] [UI] [Start] 开始分析文件: Afrojack,Lucas & Steve,DubVision - Anywhere With You (Festival Mix).flac, 大小: 34.36 MB
+[2025-11-23T14:57:55.281Z] [UI] [Step 1] ArrayBuffer 读取完成. 长度: 36030081
+[2025-11-23T14:57:55.283Z] [UI] [Step 2] 开始 decodeAudioData (Offline Mode)...
+[2025-11-23T14:57:55.526Z] [CRITICAL] Render Process Gone! Reason: crashed, Exit Code: -1073741819

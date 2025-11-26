@@ -1,0 +1,9 @@
+--- NEW SESSION STARTED ---
+[2025-11-24T05:26:58.397Z] [SYSTEM] GPU Config Loaded: {"enabled":true}
+[2025-11-24T05:26:58.399Z] [SYSTEM] GPU Acceleration: ENABLED (via config)
+[2025-11-24T05:26:58.433Z] [SYSTEM] App Started.
+[2025-11-24T05:26:58.434Z] [SYSTEM] CPU Architecture: x64
+[2025-11-24T05:27:09.367Z] [UI] [Start] 开始分析文件: IkeWilliam - 迷失幻境 (Ike Remix).mp3, 大小: 8.61 MB
+[2025-11-24T05:27:09.380Z] [UI] [Step 1] ArrayBuffer 读取完成. 长度: 9026659
+[2025-11-24T05:27:09.381Z] [UI] [Step 2] 尝试 Native AudioContext 解码...
+[2025-11-24T05:27:09.659Z] [CRITICAL] Render Process Gone! Reason: crashed, Exit Code: -1073741819
